@@ -1,0 +1,14 @@
+# Portfolio updates
+- [x] Add the requested tools with matching logos or icons.
+- [x] Use Microsoft Word with a document icon.
+- [x] Replace the contact form with the provided Calendly discovery-call calendar; omit the fixed month so future visitors see current availability.
+- [x] Replace the portrait with the supplied natural photo without green outlines.
+- [x] Use n8n's official logo artwork and colors.
+- [x] Show a visible enlargement control inside case-study windows and verify it.
+- [x] Remove the Format item from the contact section.
+- [x] Restore the portrait's larger size and clean light-mode presentation.
+- [x] Match the n8n logo to the supplied connected-node reference.
+- [x] Add enlargement-window animation and black accents in light mode.
+- [ ] Restore light surfaces throughout light mode.
+- [ ] Remove the portrait border while preserving its natural appearance and size.
+- [ ] Polish and verify the mobile layout and project windows.
